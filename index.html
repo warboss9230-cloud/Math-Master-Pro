@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111126"><title>Math Master PRO</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar">
+  <button class="brand" id="logoTap"><span class="brand-icon">∑</span><span>MATH MASTER <b>PRO</b></span></button>
+  <div class="stats">
+    <div class="stat"><small>BEST</small><strong id="headerBest">0</strong></div>
+    <div class="stat"><small>🏆 TROPHIES</small><strong id="headerTrophies">0</strong></div>
+    <div class="stat"><small>MATCHES</small><strong id="headerMatches">0</strong></div>
+    <button class="icon-btn" id="scoreboardBtn" title="Scoreboard">🏅</button>
+  </div>
+</header>
+<main>
+<section class="screen active" id="homeScreen">
+ <div class="hero"><div class="eyebrow">THINK • SOLVE • WIN</div><h1>Become a<br><span>Math Champion!</span></h1>
+ <p>Practice maths, beat your best score and collect trophies.</p>
+ <div class="setup-card">
+  <label for="playerName">PLAYER NAME</label><input id="playerName" maxlength="24" placeholder="Enter your name">
+  <label for="classLevel">SELECT YOUR CLASS</label><select id="classLevel"></select>
+  <button class="primary-btn" id="startBtn">START CHALLENGE →</button>
+  <p class="hint">10 questions · 15 seconds each · +10 points for every correct answer</p>
+  <p class="hint" id="databaseStatus">Connecting to question bank…</p>
+ </div></div>
+</section>
+<section class="screen" id="quizScreen">
+ <div class="quiz-top"><div><small>PLAYER</small><strong id="quizPlayerName">Player</strong></div><div><small>CLASS</small><strong id="quizClass">1</strong></div><div><small>SCORE</small><strong id="score">0</strong></div><div class="timer-wrap"><small>TIME</small><strong id="timer">15</strong></div></div>
+ <div class="progress-track"><div id="progressBar"></div></div>
+ <div class="question-card"><div class="question-meta"><span id="questionNumber">QUESTION 1 / 10</span><span id="questionTopic">MATHS</span></div><h2 id="questionText">Loading question…</h2><div class="options" id="options"></div><div id="feedback" class="feedback" aria-live="polite"></div></div>
+</section>
+<section class="screen" id="resultScreen"><div class="result-card"><div class="trophy-big" id="resultTrophy">🏆</div><div class="eyebrow">CHALLENGE COMPLETED</div><h1 id="resultTitle">Well Played!</h1><div class="final-score"><strong id="finalScore">0</strong><span>/ 100</span></div><p id="resultMessage"></p><div class="result-stats"><div><strong id="correctCount">0</strong><small>CORRECT</small></div><div><strong id="wrongCount">0</strong><small>INCORRECT</small></div><div><strong id="resultClass">1</strong><small>CLASS</small></div></div><button class="primary-btn" id="playAgainBtn">PLAY AGAIN ↻</button><button class="secondary-btn" id="homeBtn">HOME</button></div></section>
+<section class="screen" id="scoreboardScreen"><div class="panel"><div class="panel-heading"><div><div class="eyebrow">GLOBAL TOP PLAYERS</div><h1>Scoreboard</h1></div><button class="icon-btn" id="scoreboardHomeBtn">✕</button></div><div id="scoreboardList" class="scoreboard-list"></div><button class="secondary-btn" id="scoreboardBackBtn">BACK</button></div></section>
+<section class="screen" id="adminLoginScreen"><div class="panel narrow"><div class="eyebrow">RESTRICTED AREA</div><h1>Admin Login</h1><label for="adminEmail">ADMIN EMAIL</label><input type="email" id="adminEmail" placeholder="Admin email" autocomplete="username"><label for="adminPassword">ADMIN PASSWORD</label><input type="password" id="adminPassword" placeholder="Password" autocomplete="current-password"><button class="primary-btn" id="adminLoginBtn">LOGIN</button><button class="secondary-btn" id="adminCancelBtn">CANCEL</button><p class="hint">Create the admin user in Supabase Authentication, then grant admin role using the SQL instructions in README.</p><p id="adminLoginError" class="error"></p></div></section>
+<section class="screen" id="adminScreen"><div class="panel"><div class="panel-heading"><div><div class="eyebrow">SUPABASE QUESTION MANAGER</div><h1>Admin Panel</h1></div><button class="icon-btn" id="adminLogoutBtn">✕</button></div>
+<p class="hint">Signed in as <strong id="adminSignedInEmail"></strong></p>
+<label for="adminClass">SELECT CLASS</label><select id="adminClass"></select>
+<div class="admin-form"><div class="eyebrow">UPLOAD QUESTION BANK</div><label for="questionFile">UPLOAD JSON OR CSV FILE</label><input type="file" id="questionFile" accept=".json,.csv,application/json,text/csv"><p class="hint">JSON: array of objects with question, options (4 items), answer (0–3 or exact option), topic. CSV: question, option1, option2, option3, option4, answer, topic. Upload replaces selected class bank.</p><button class="primary-btn" id="uploadQuestionsBtn">SAVE QUESTION FILE ONLINE</button><div class="divider-line"></div>
+<div class="eyebrow">ADD ONE QUESTION ONLINE</div><label for="newQuestion">QUESTION</label><textarea id="newQuestion" rows="2" placeholder="Enter question"></textarea><label>FOUR OPTIONS</label><div class="option-inputs"><input id="opt0" placeholder="Option A"><input id="opt1" placeholder="Option B"><input id="opt2" placeholder="Option C"><input id="opt3" placeholder="Option D"></div><label for="correctAnswer">CORRECT ANSWER</label><select id="correctAnswer"><option value="0">Option A</option><option value="1">Option B</option><option value="2">Option C</option><option value="3">Option D</option></select><label for="newTopic">TOPIC (OPTIONAL)</label><input id="newTopic" placeholder="e.g. Addition"><button class="primary-btn" id="addQuestionBtn">ADD QUESTION ONLINE +</button></div>
+<h2 class="list-title">Online questions <span id="adminQuestionCount">0</span></h2><div id="adminQuestionList" class="admin-question-list"></div><p id="adminStatus" class="hint"></p></div></section>
+</main><footer><span>© 2026 Math Master PRO</span><span>Learn • Play • Grow</span></footer>
+</div>
+</body></html>
