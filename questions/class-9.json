@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Evaluate 3\u00b2 + 3\u00b2.",
+    "options": [
+      "19",
+      "17",
+      "21",
+      "18"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 4\u00b2 + 4\u00b2.",
+    "options": [
+      "31",
+      "35",
+      "32",
+      "33"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 5\u00b2 + 5\u00b2.",
+    "options": [
+      "53",
+      "50",
+      "51",
+      "49"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 6\u00b2 + 6\u00b2.",
+    "options": [
+      "72",
+      "73",
+      "71",
+      "75"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 7\u00b2 + 7\u00b2.",
+    "options": [
+      "99",
+      "97",
+      "101",
+      "98"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 8\u00b2 + 8\u00b2.",
+    "options": [
+      "127",
+      "131",
+      "128",
+      "129"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 9\u00b2 + 9\u00b2.",
+    "options": [
+      "165",
+      "162",
+      "163",
+      "161"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 10\u00b2 + 10\u00b2.",
+    "options": [
+      "200",
+      "201",
+      "199",
+      "203"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 11\u00b2 + 2\u00b2.",
+    "options": [
+      "126",
+      "124",
+      "128",
+      "125"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 12\u00b2 + 3\u00b2.",
+    "options": [
+      "152",
+      "156",
+      "153",
+      "154"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 13\u00b2 + 4\u00b2.",
+    "options": [
+      "188",
+      "185",
+      "186",
+      "184"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 2\u00b2 + 5\u00b2.",
+    "options": [
+      "29",
+      "30",
+      "28",
+      "32"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 3\u00b2 + 6\u00b2.",
+    "options": [
+      "46",
+      "44",
+      "48",
+      "45"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 4\u00b2 + 7\u00b2.",
+    "options": [
+      "64",
+      "68",
+      "65",
+      "66"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 5\u00b2 + 8\u00b2.",
+    "options": [
+      "92",
+      "89",
+      "90",
+      "88"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 6\u00b2 + 9\u00b2.",
+    "options": [
+      "117",
+      "118",
+      "116",
+      "120"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 7\u00b2 + 10\u00b2.",
+    "options": [
+      "150",
+      "148",
+      "152",
+      "149"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 8\u00b2 + 2\u00b2.",
+    "options": [
+      "67",
+      "71",
+      "68",
+      "69"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 9\u00b2 + 3\u00b2.",
+    "options": [
+      "93",
+      "90",
+      "91",
+      "89"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 10\u00b2 + 4\u00b2.",
+    "options": [
+      "116",
+      "117",
+      "115",
+      "119"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 11\u00b2 + 5\u00b2.",
+    "options": [
+      "147",
+      "145",
+      "149",
+      "146"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 12\u00b2 + 6\u00b2.",
+    "options": [
+      "179",
+      "183",
+      "180",
+      "181"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 13\u00b2 + 7\u00b2.",
+    "options": [
+      "221",
+      "218",
+      "219",
+      "217"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 2\u00b2 + 8\u00b2.",
+    "options": [
+      "68",
+      "69",
+      "67",
+      "71"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 3\u00b2 + 9\u00b2.",
+    "options": [
+      "91",
+      "89",
+      "93",
+      "90"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 4\u00b2 + 10\u00b2.",
+    "options": [
+      "115",
+      "119",
+      "116",
+      "117"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 5\u00b2 + 2\u00b2.",
+    "options": [
+      "32",
+      "29",
+      "30",
+      "28"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 6\u00b2 + 3\u00b2.",
+    "options": [
+      "45",
+      "46",
+      "44",
+      "48"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 7\u00b2 + 4\u00b2.",
+    "options": [
+      "66",
+      "64",
+      "68",
+      "65"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 8\u00b2 + 5\u00b2.",
+    "options": [
+      "88",
+      "92",
+      "89",
+      "90"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 9\u00b2 + 6\u00b2.",
+    "options": [
+      "120",
+      "117",
+      "118",
+      "116"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 10\u00b2 + 7\u00b2.",
+    "options": [
+      "149",
+      "150",
+      "148",
+      "152"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 11\u00b2 + 8\u00b2.",
+    "options": [
+      "186",
+      "184",
+      "188",
+      "185"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 12\u00b2 + 9\u00b2.",
+    "options": [
+      "224",
+      "228",
+      "225",
+      "226"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 13\u00b2 + 10\u00b2.",
+    "options": [
+      "272",
+      "269",
+      "270",
+      "268"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 2\u00b2 + 2\u00b2.",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "11"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 3\u00b2 + 3\u00b2.",
+    "options": [
+      "19",
+      "17",
+      "21",
+      "18"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 4\u00b2 + 4\u00b2.",
+    "options": [
+      "31",
+      "35",
+      "32",
+      "33"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 5\u00b2 + 5\u00b2.",
+    "options": [
+      "53",
+      "50",
+      "51",
+      "49"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 6\u00b2 + 6\u00b2.",
+    "options": [
+      "72",
+      "73",
+      "71",
+      "75"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 7\u00b2 + 7\u00b2.",
+    "options": [
+      "99",
+      "97",
+      "101",
+      "98"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 8\u00b2 + 8\u00b2.",
+    "options": [
+      "127",
+      "131",
+      "128",
+      "129"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 9\u00b2 + 9\u00b2.",
+    "options": [
+      "165",
+      "162",
+      "163",
+      "161"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 10\u00b2 + 10\u00b2.",
+    "options": [
+      "200",
+      "201",
+      "199",
+      "203"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 11\u00b2 + 2\u00b2.",
+    "options": [
+      "126",
+      "124",
+      "128",
+      "125"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 12\u00b2 + 3\u00b2.",
+    "options": [
+      "152",
+      "156",
+      "153",
+      "154"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 13\u00b2 + 4\u00b2.",
+    "options": [
+      "188",
+      "185",
+      "186",
+      "184"
+    ],
+    "answer": 1,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 2\u00b2 + 5\u00b2.",
+    "options": [
+      "29",
+      "30",
+      "28",
+      "32"
+    ],
+    "answer": 0,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 3\u00b2 + 6\u00b2.",
+    "options": [
+      "46",
+      "44",
+      "48",
+      "45"
+    ],
+    "answer": 3,
+    "topic": "Algebra"
+  },
+  {
+    "question": "Evaluate 4\u00b2 + 7\u00b2.",
+    "options": [
+      "64",
+      "68",
+      "65",
+      "66"
+    ],
+    "answer": 2,
+    "topic": "Algebra"
+  }
+]
