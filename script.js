@@ -32,3 +32,18 @@ function wire(){fillSelect("classLevel");fillSelect("adminClass");$("startBtn").
 function boot(){wire();updateStats();initClient();if(state.client){state.client.auth.getSession().then(({data})=>{if(data.session)state.user=data.session.user;});}if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});}
 document.addEventListener("DOMContentLoaded",boot);
 })();
+
+async function testConnection() {
+  const { data, error } = await supabase
+    .from('YOUR_TABLE_NAME')
+    .select('*');
+
+  if (error) {
+    console.log("Connection Error:", error.message);
+  } else {
+    console.log("Supabase Connected Successfully!");
+    console.log(data);
+  }
+}
+
+testConnection();
